@@ -22,7 +22,6 @@
 - 🏛️ Fui **líder técnico en prácticas** en la Dirección TIC de la Gobernación de Córdoba: un equipo de 5 personas, un sistema web de gestión de activos tecnológicos, todo el ciclo de vida del software.
 - 🧪 Me importan las **pruebas automatizadas**, la **revisión de código** y la **arquitectura limpia**.
 - 🤖 Uso **IA agéntica (Claude Code)** a diario para desarrollar, probar y documentar, y reviso siempre lo que genera.
-- 🔎 Busco mi primer rol como **Desarrollador Backend Junior** (remoto, híbrido o presencial).
 
 ### 🛠️ Stack
 
