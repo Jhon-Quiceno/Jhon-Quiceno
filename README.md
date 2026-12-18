@@ -43,7 +43,7 @@
 
 ### 💼 Experiencia
 
-**Desarrollador de Software · Líder Técnico (Prácticas)** — Gobernación de Córdoba, Dirección TIC · *ago – dic 2026*
+**Desarrollador de Software · Líder Técnico (Prácticas)** — Gobernación de Córdoba, Dirección TIC · *ago – dic 2026*<br/>
 Requerimientos, prototipado, diseño, desarrollo, pruebas y despliegue de un sistema web de gestión de activos tecnológicos (Laravel, MySQL, Docker, GitHub Actions), además de soporte técnico e infraestructura.
 
 ### 🐍 Actividad
