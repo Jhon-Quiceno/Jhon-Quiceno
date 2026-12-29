@@ -3,7 +3,7 @@
 # Hola, soy Jhon Quiceno 👋
 
 <a href="https://github.com/Jhon-Quiceno">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&lines=Ingeniero+de+Sistemas;Desarrollador+Backend+Java+%2B+Spring+Boot;Python+%C2%B7+Flask+%C2%B7+Machine+Learning;APIs+REST+%C2%B7+Docker+%C2%B7+CI%2FCD;Construyo+software+probado+y+mantenible" alt="Ingeniero de Sistemas · Desarrollador Backend Java" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&lines=Ingeniero+de+Sistemas;Desarrollador+Backend+Java+%2B+Spring+Boot;Python+%C2%B7+Flask+%C2%B7+Machine+Learning;Go+%C2%B7+PostgreSQL+%C2%B7+React;APIs+REST+%C2%B7+Docker+%C2%B7+CI%2FCD;Construyo+software+probado+y+mantenible" alt="Ingeniero de Sistemas · Desarrollador Backend Java" />
 </a>
 
 <p>
@@ -26,7 +26,7 @@
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,py,flask,php,laravel&perline=10" alt="Lenguajes y frameworks backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,py,flask,php,laravel,go&perline=10" alt="Lenguajes y frameworks backend" /><br/>
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,flutter&perline=10" alt="Frontend y móvil" /><br/>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,githubactions,git,linux,nginx,aws,gcp&perline=10" alt="Datos, DevOps y nube" />
 </p>
@@ -35,6 +35,7 @@
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [**Kipu**](https://github.com/KarloZ7715/kipu) | Plataforma multiempresa de inventario, punto de venta y finanzas operativas para comercios (proyecto en equipo, en desarrollo). Trabajo en los módulos de caja, perfil fiscal, usuarios y ventas. | Go · PostgreSQL (RLS) · React · TypeScript |
 | [**KoroFin**](https://github.com/Jhon-Quiceno/KoroFin) | App de finanzas personales: backend organizado por dominio, autenticación JWT, asistente con IA multi-proveedor y despliegue en Google Cloud Run. | Java 21 · Spring Boot · PostgreSQL · Flutter |
 | [**ForoHub**](https://github.com/Jhon-Quiceno/challenge-forohub) | API REST de foro con autenticación JWT, reglas de negocio validadas y documentación Swagger. | Java · Spring Boot · Spring Security |
 | [**ElectroCode**](https://github.com/KarloZ7715/fingerprintweb) | Plataforma de control de asistencia con huella dactilar y alarmas IoT en tiempo real (proyecto en equipo). | PHP · Laravel · Filament · Livewire · Docker |
